@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:01:10.547Z",
+  "generatedAt": "2026-12-03T04:12:22.154Z",
   "owner": "bala2006",
   "scope": "Public non-fork repositories; commit activity on each default branch.",
   "repos": [
@@ -142,7 +142,7 @@
       "primaryLanguage": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "pushedAt": "2026-11-25T21:37:03Z",
+      "pushedAt": "2026-12-03T03:25:23Z",
       "archived": false,
       "area": "AI systems"
     },
@@ -218,7 +218,7 @@
   "pullRequests": 81,
   "issues": 18,
   "commits52w": 478,
-  "activeRepos90d": 16,
+  "activeRepos90d": 15,
   "languages": [
     {
       "name": "TypeScript",
@@ -1879,7 +1879,7 @@
     {
       "name": "reliable-deepfake-detection",
       "url": "https://github.com/bala2006/reliable-deepfake-detection",
-      "commits90d": 4
+      "commits90d": 1
     },
     {
       "name": "Tactical-Grid",
@@ -1889,7 +1889,7 @@
     {
       "name": "traffic-safety-compute-reliability-benchmark",
       "url": "https://github.com/bala2006/traffic-safety-compute-reliability-benchmark",
-      "commits90d": 2
+      "commits90d": 0
     },
     {
       "name": "transport-demand-forecasting",
