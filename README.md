@@ -1,110 +1,97 @@
-<div align="center">
+# Bala Chandra Sekhar Reddy Moole
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/hero-mobile-light.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-dark.svg" alt="Bala Chandra Sekhar Reddy Moole (@bala2006). I build AI systems, research tools, and apps, then make the results easy to inspect. Currently building Octopus, a local-first team of AI agents that plans, builds, reviews, and tests software." width="100%">
-</picture>
+**AI systems developer · Independent app developer · Final-year Computer Science student**
 
-</div>
+VIT-AP University, India · B.Tech in Computer Science and Engineering (2023–2027)
 
-I turn ambitious ideas into working software, then make the results easy to inspect.
+I build AI agents, developer tools and mobile applications, from the initial idea and architecture through implementation, testing and release. I am particularly interested in making AI systems more reliable, efficient and useful in real-world tasks.
 
-[Selected work](#selected-work) · [At a glance](#at-a-glance) · [Activity](#commit-activity) · [Skills](#skills) · [All repositories](#all-public-repositories) · [LinkedIn](https://www.linkedin.com/in/bala-chandra-sekhar-reddy-moole/)
+[Portfolio](https://balachandrasekhar.me/) · [LinkedIn](https://www.linkedin.com/in/bala-chandra-sekhar-reddy-moole/) · [GitHub repositories](https://github.com/bala2006?tab=repositories)
 
-## Selected work
+## What I work on
 
-**AI systems**
+| Area | Hands-on experience |
+| --- | --- |
+| **Agentic AI** | Multi-agent orchestration, tool calling, MCP, context management, task planning, verification and AI-assisted software development |
+| **Mobile & full-stack development** | Native Android and Flutter apps, responsive UI, voice interfaces, backend APIs, authentication, databases and Android release workflows |
+| **Machine learning & research** | Time-series forecasting, deep learning, computer vision, model evaluation, explainability and reproducible experiments |
+| **Developer & creative tools** | Reusable agent skills, browser automation, game development workflows and automated media generation |
 
-- **[Nero](https://github.com/bala2006/nero)** — an on-device assistant that plans tasks, uses tools, and connects to MCP servers.
-- **[Octopus](https://github.com/bala2006/octopus)** — a local-first team of AI agents that plans, builds, reviews, and tests software.
+## Featured projects
 
-**Forecasting and research**
+### AI systems & open-source tools
 
-- **[JMA ETAS Benchmark](https://github.com/bala2006/jma-etas-benchmark)** — reproducible 72-hour probabilistic earthquake forecasts for Tohoku and Kanto.
-- **[Transport Demand Forecasting](https://github.com/bala2006/transport-demand-forecasting)** — NYC taxi demand prediction with model comparisons and SHAP explanations.
+| Project | What it does |
+| --- | --- |
+| **[Octopus](https://github.com/bala2006/octopus)** · B.Tech capstone | A local-first AI software engineering team that assigns work to specialist agents, coordinates implementation, reviews changes according to risk and verifies requirements with evidence. |
+| **[GameDNA 3.0](https://github.com/bala2006/game-dna)** · Kiroween 2026 | An agent-independent game development library with selectively loaded skills, reusable game logic and specialist roles. Built as a two-person hackathon project. [Demo](https://youtu.be/ir2jNC5PtHk) · [Website](https://bala2006.github.io/game-dna/) |
+| **[Nyro](https://github.com/bala2006/nyro)** · Android | A voice-enabled Android assistant that understands the screen and operates apps using validated tool calls and user-controlled execution. |
+| **[Laya Browser MCP](https://github.com/bala2006/laya-browser-mcp)** | A browser automation layer combining local decision models, deterministic rules and LLM fallback. |
+| **[Nero](https://github.com/bala2006/nero)** | A local-first AI assistant with multi-step planning, MCP integration, sandboxed execution and an audit trail. |
+| **[AgentMesh MCP](https://github.com/bala2006/agentmesh-mcp)** | A lightweight coordination gateway for sharing project context, tasks and artifacts between coding agents. |
 
-**Apps and games**
+### Applications
 
-- **[Helium](https://github.com/bala2006/Helium)** — an Android video editor controlled through natural-language edit instructions.
-- **[Tactical Grid](https://github.com/bala2006/Tactical-Grid)** — a tower-defense game pairing a Flutter UI with a native C++ engine.
+| Product | What it does |
+| --- | --- |
+| **NeXtStep** | AI interview practice, personalized feedback, ATS resume analysis and resume building, with speech-enabled interview interactions. [Google Play](https://play.google.com/store/apps/details?id=com.soma.productivity) |
+| **[Luna Calorie](https://github.com/bala2006/luna-calorie-releases)** | An AI-powered food journal with meal logging through voice, images, text and barcodes, plus nutrition and goal tracking. In development. |
 
-## At a glance
+### Applied machine learning & research
+
+| Project | Research focus |
+| --- | --- |
+| **[Transport Demand Forecasting](https://github.com/bala2006/transport-demand-forecasting)** | Urban mobility demand prediction, model comparison and SHAP-based explanations. |
+| **[RailResilient](https://github.com/bala2006/railresilient-forecasting)** | Probabilistic rail-delay forecasting under missing or unreliable data. |
+| **[JMA ETAS Benchmark](https://github.com/bala2006/jma-etas-benchmark)** | Reproducible probabilistic earthquake forecasting benchmarks. |
+| **[Reliable Deepfake Detection](https://github.com/bala2006/reliable-deepfake-detection)** | Generalizable deepfake detection and evidence-stability experiments. |
+
+## Currently exploring
+
+- More reliable, low-latency and token-efficient agent architectures.
+- Small language models, efficient inference and foundation-model research.
+- Native Android development, reusable UI components and AI-powered applications.
+- Agent-assisted game development and automated creative workflows.
+
+My long-term goal is to contribute to the development of world-leading foundation models in India.
+
+## Technical skills
+
+| | |
+| --- | --- |
+| **Languages** | Python · TypeScript · JavaScript · Kotlin · Dart · C++ |
+| **AI engineering** | LLM APIs · MCP · Multi-agent systems · Tool calling · Speech-to-text / text-to-speech · Model evaluation |
+| **Application development** | Android SDK · Flutter · Node.js · Express · REST APIs |
+| **Data & ML** | PyTorch · Time-series forecasting · Computer vision · Explainable AI |
+| **Infrastructure** | Git · GitHub Actions · Firebase · SQLite · Google Cloud · Azure AI |
+
+<details>
+<summary><b>GitHub activity & repository analytics</b></summary>
+
+### Repository overview
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/analytics/overview-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/analytics/overview-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/overview-light.svg">
-  <img src="./assets/analytics/overview-dark.svg" alt="Overview of my public, non-fork repositories: totals for repositories, default-branch commits over the last 52 weeks, repositories active in the last 90 days, stars, pull requests and issues, followed by the share of code by language." width="100%">
+  <img src="./assets/analytics/overview-dark.svg" alt="Public repository totals, recent activity and language distribution." width="100%">
 </picture>
 
-## Commit activity
+### Commit activity
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/analytics/activity-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="./assets/analytics/activity-mobile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg">
-  <img src="./assets/analytics/activity-dark.svg" alt="Contribution calendar of daily commits across public default branches over the last 52 weeks, followed by my most active repositories over the last 90 days." width="100%">
+  <img src="./assets/analytics/activity-dark.svg" alt="Public default-branch commit activity over the last 52 weeks." width="100%">
 </picture>
 
-Both charts are rebuilt daily from GitHub's public API. Commit counts cover default branches of public, non-fork repositories and include every author, so they differ from GitHub's personal contribution graph.
-
-## Skills
-
-- **Languages** — Python · TypeScript · Dart · Kotlin · C++ · PowerShell
-- **Platforms and tools** — Flutter · Android · Node.js · MCP · GitHub Actions
-- **Problem spaces** — AI agents · Forecasting · ML research · Mobile apps · Developer tools
-
-## All public repositories
-
-<details>
-<summary>17 public repositories, grouped by the question each one tackles</summary>
-
-**AI systems and developer tools**
-
-| Project | What it explores |
-| --- | --- |
-| [Nero](https://github.com/bala2006/nero) | An on-device agentic assistant that plans tasks, uses tools, and connects to MCP servers. |
-| [Octopus](https://github.com/bala2006/octopus) | A local-first team of AI agents that plans, builds, reviews, and tests software in a project folder. |
-| [AgentMesh MCP](https://github.com/bala2006/agentmesh-mcp) | A lightweight MCP gateway for shared project context and coding-agent coordination. |
-| [Laya Browser MCP](https://github.com/bala2006/laya-browser-mcp) | Browser automation with a local decision model and an MCP sampling fallback. |
-| [Kiro Engineering Toolkit](https://github.com/bala2006/kiro-eng-toolkit) | Engineering tools and workflows. |
-
-**Forecasting and reliability**
-
-| Project | What it explores |
-| --- | --- |
-| [RailResilient](https://github.com/bala2006/railresilient-forecasting) | Probabilistic rail-delay forecasts when real-time feeds are missing, delayed, or unreliable. |
-| [JMA ETAS Benchmark](https://github.com/bala2006/jma-etas-benchmark) | Reproducible 72-hour probabilistic earthquake forecasts for the Tohoku and Kanto region. |
-| [Transport Demand Forecasting](https://github.com/bala2006/transport-demand-forecasting) | NYC taxi demand prediction, model comparisons, and SHAP explanations. |
-| [Traffic Safety Reliability Benchmark](https://github.com/bala2006/traffic-safety-compute-reliability-benchmark) | How model size and compute budget affect calibrated crash-risk prediction. |
-
-**Machine learning research**
-
-| Project | What it explores |
-| --- | --- |
-| [Reliable Deepfake Detection](https://github.com/bala2006/reliable-deepfake-detection) | Experiments on generalizable deepfake detection and evidence-stability methods. |
-| [Voice Detection](https://github.com/bala2006/voice-detection) | Voice detection experiments. |
-
-**Apps and creative tools**
-
-| Project | What it explores |
-| --- | --- |
-| [Helium](https://github.com/bala2006/Helium) | An Android video editor controlled through natural-language edit instructions. |
-| [Tactical Grid](https://github.com/bala2006/Tactical-Grid) | A tower-defense game pairing a Flutter UI with a native C++ engine. |
-| [Luna Calorie Releases](https://github.com/bala2006/luna-calorie-releases) | Release notes, news, and issue tracking for Luna Calorie. |
-| [Crazy Ads](https://github.com/bala2006/crazy-ads) | A creative project space. |
-
-**Experiments and community tools**
-
-| Project | What it explores |
-| --- | --- |
-| [Laya Rail](https://github.com/bala2006/laya-rail) | An experiment in the Laya project family. |
-| [Cobblemon Client](https://github.com/bala2006/cobblemon-client-1.21.1) | A verified installer for a Minecraft 1.21.1 Fabric client setup. |
+These charts are refreshed daily from GitHub's public API. Commit totals cover public, non-fork default branches and include all authors; they are not personal contribution totals.
 
 </details>
 
-## Find me
+---
 
-[LinkedIn](https://www.linkedin.com/in/bala-chandra-sekhar-reddy-moole/) · [All public repositories](https://github.com/bala2006?tab=repositories)
+**Open to conversations about AI research, engineering internships, open-source collaboration and building useful AI products.**
+
+[Portfolio](https://balachandrasekhar.me/) · [LinkedIn](https://www.linkedin.com/in/bala-chandra-sekhar-reddy-moole/) · [Explore all repositories](https://github.com/bala2006?tab=repositories)
