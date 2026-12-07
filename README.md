@@ -37,13 +37,14 @@ My focus is on reliable, efficient agentic AI and practical applications of mach
 
 ---
 
-### AI Systems & Open Source
+### AI Systems & Developer Tools
 
 | Project | Domain | What It Does |
 | :--- | :--- | :--- |
 | **[Octopus](https://github.com/bala2006/octopus)** | ![B.Tech Capstone](./assets/badges-v1/b-tech-capstone.svg) | Fourth-year capstone: a local-first agentic coding harness that organizes specialist AI agents, plans and executes software tasks, performs risk-based reviews and verifies requirements against evidence. |
 | **[GameDNA 3.0](https://github.com/bala2006/game-dna)** | ![Kiroween 2026](./assets/badges-v1/kiroween-2026.svg) | Agent-independent game development library with selectively loaded skills, reusable reference code and specialist roles. Built by a two-person team. [Demo](https://youtu.be/ir2jNC5PtHk) · [Website](https://bala2006.github.io/game-dna/) |
 | **[NYRO](https://github.com/bala2006/nyro)** | ![Native Android](./assets/badges-v1/native-android.svg) | Voice-enabled Android AI companion that understands the screen and performs device tasks through validated tool calls. |
+| **[Android Native Library](https://github.com/bala2006/android-native-library)** | ![Agent Skills](./assets/badges-v1/agent-skills.svg) | Agent-independent native Android development library with selectively loaded skills, specialist roles and reference implementations for responsive UI, animation, onboarding and graphics. Reference tests and CI; live host and device evaluation remain ongoing. |
 | **[Vox Style Motion MCP](https://github.com/bala2006/Vox-Style-Motion-mcp)** | ![Generative Media](./assets/badges-v1/generative-media.svg) | MCP-based explainer and product-demo video generation from structured scene specifications using Remotion and Sarvam AI or ElevenLabs narration. |
 
 ---
@@ -53,7 +54,7 @@ My focus is on reliable, efficient agentic AI and practical applications of mach
 | Area | Current work |
 | :--- | :--- |
 | **AI agent efficiency** | Improving agent reliability, latency, context management and token usage. |
-| **Android Native Library** | Building a reusable agent-independent knowledge and reference-code library for native Android development, responsive layouts, motion, onboarding and graphics. |
+| **Native Android engineering** | Improving the Android Native Library and developing reusable design-system, animation and graphics patterns. |
 | **Framecraft & game development** | Building an agent-driven video creation workflow with local narration and a unified JSON rendering pipeline; exploring AI-native game development. |
 | **Foundation-model research** | Exploring small language models, efficient inference and model architecture; an area of ongoing learning and experimentation. |
 
@@ -63,12 +64,20 @@ My focus is on reliable, efficient agentic AI and practical applications of mach
 
 | Project | Domain | Research Focus |
 | :--- | :--- | :--- |
-| **Pixel 1.0** (private research prototype) | ![Language Model](./assets/badges-v1/language-model.svg) | Small language-model architecture and training experiments in PyTorch: a ~10M-parameter dense baseline, a ~7M-parameter sparse MoE variant, GQA, RoPE, and sequence packing. Training pipeline smoke-tested; full model quality and reasoning ability are not established. |
+| **[Pixel 1.0](https://github.com/bala2006/pixel)** | ![Language Model](./assets/badges-v1/language-model.svg) | Small language-model architecture and training experiments in PyTorch: a 9.96M-parameter dense baseline and a ~7M-parameter sparse MoE variant, GQA, RoPE and sequence packing. Training pipeline smoke-tested; full model quality and reasoning ability are not established. |
 | **[Transportation Demand Forecasting](https://github.com/bala2006/transport-demand-forecasting)** | ![Time Series](./assets/badges-v1/time-series.svg) | Hourly NYC taxi demand prediction, comparison of five models and SHAP explanations. |
 | **[RailResilient](https://github.com/bala2006/railresilient-forecasting)** | ![Transport Reliability](./assets/badges-v1/transport-reliability.svg) | CPU-first probabilistic railway delay forecasting under missing, stale or unreliable observations. |
 | **[Traffic-Safety Compute-Reliability](https://github.com/bala2006/traffic-safety-compute-reliability-benchmark)** | ![Efficient ML](./assets/badges-v1/efficient-ml.svg) | Evaluates model size, calibration and reliability trade-offs in crash / near-crash risk prediction. |
 | **[JMA ETAS Benchmark](https://github.com/bala2006/jma-etas-benchmark)** | ![Scientific ML](./assets/badges-v1/scientific-ml.svg) | Reproducible 72-hour probabilistic earthquake forecasting benchmark using the JMA catalog, ETAS and a historical-rate baseline. |
 | **[Reliable Deepfake Detection](https://github.com/bala2006/reliable-deepfake-detection)** | ![Computer Vision](./assets/badges-v1/computer-vision.svg) | Research experiments in sparse expert routing, evidence stability and cross-dataset generalization; ongoing evaluation. |
+
+---
+
+### Game Development
+
+| Project | Domain | What It Does |
+| :--- | :--- | :--- |
+| **[Last Bell](https://github.com/bala2006/Last-Bell)** | ![Game Development](./assets/badges-v1/game-development.svg) | 3D voxel survival party-game project built with Godot and native C++, featuring tag-based elimination, dynamic match modifiers and progression. In development; multiplayer capacity and release readiness are not independently verified. |
 
 ---
 
