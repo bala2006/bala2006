@@ -44,9 +44,6 @@ My focus is on reliable, efficient agentic AI and practical applications of mach
 | **[Octopus](https://github.com/bala2006/octopus)** | ![B.Tech Capstone](./assets/badges-v1/b-tech-capstone.svg) | Fourth-year capstone: a local-first agentic coding harness that organizes specialist AI agents, plans and executes software tasks, performs risk-based reviews and verifies requirements against evidence. |
 | **[GameDNA 3.0](https://github.com/bala2006/game-dna)** | ![Kiroween 2026](./assets/badges-v1/kiroween-2026.svg) | Agent-independent game development library with selectively loaded skills, reusable reference code and specialist roles. Built by a two-person team. [Demo](https://youtu.be/ir2jNC5PtHk) · [Website](https://bala2006.github.io/game-dna/) |
 | **[NYRO](https://github.com/bala2006/nyro)** | ![Native Android](./assets/badges-v1/native-android.svg) | Voice-enabled Android AI companion that understands the screen and performs device tasks through validated tool calls. |
-| **[Nero](https://github.com/bala2006/nero)** | ![Agentic AI](./assets/badges-v1/agentic-ai.svg) | Local-first AI assistant with multi-step planning, MCP integration, sandboxed execution and a local audit trail. |
-| **[Laya Browser MCP](https://github.com/bala2006/laya-browser-mcp)** | ![Browser Automation](./assets/badges-v1/browser-automation.svg) | Browser automation research combining Playwright tools, local decision models, deterministic rules and LLM fallback. |
-| **[AgentMesh MCP](https://github.com/bala2006/agentmesh-mcp)** | ![MCP · MVP](./assets/badges-v1/mcp-mvp.svg) | Lightweight coordination gateway for sharing project context, tasks and artifacts between coding agents. |
 
 ---
 
