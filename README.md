@@ -1,3 +1,8 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-v2/hero-mobile.svg">
+  <img src="./assets/profile-v2/hero.svg" alt="Bala Chandra Sekhar Reddy Moole — AI systems developer, independent app developer and final-year Computer Science student at VIT-AP University." width="100%">
+</picture>
+
 # Bala Chandra Sekhar Reddy Moole
 
 **AI systems developer · Independent app developer · Final-year Computer Science student**
@@ -10,6 +15,8 @@ I build AI agents, developer tools and mobile applications, from the initial ide
 
 ## What I work on
 
+<img src="./assets/profile-v2/focus.svg" alt="Agentic AI, mobile apps, ML research and developer tools" width="100%">
+
 | Area | Hands-on experience |
 | --- | --- |
 | **Agentic AI** | Multi-agent orchestration, tool calling, MCP, context management, task planning, verification and AI-assisted software development |
@@ -18,6 +25,14 @@ I build AI agents, developer tools and mobile applications, from the initial ide
 | **Developer & creative tools** | Reusable agent skills, browser automation, game development workflows and automated media generation |
 
 ## Featured projects
+
+<div align="center">
+  <a href="https://github.com/bala2006/octopus"><img src="./assets/profile-v2/octopus.svg" width="48%" alt="Octopus: Multi-agent software engineering with planning, review and verification."></a>
+  <a href="https://github.com/bala2006/game-dna"><img src="./assets/profile-v2/gamedna.svg" width="48%" alt="GameDNA 3.0: Reusable game development skills and specialist agents for coding AI."></a>
+  <br>
+  <a href="https://github.com/bala2006/nyro"><img src="./assets/profile-v2/nyro.svg" width="48%" alt="Nyro: Voice-enabled phone assistant with screen understanding and tools."></a>
+  <a href="https://play.google.com/store/apps/details?id=com.soma.productivity"><img src="./assets/profile-v2/nextstep.svg" width="48%" alt="NeXtStep: AI interviews, feedback and ATS resume analysis and building."></a>
+</div>
 
 ### AI systems & open-source tools
 
@@ -53,7 +68,7 @@ I build AI agents, developer tools and mobile applications, from the initial ide
 - Native Android development, reusable UI components and AI-powered applications.
 - Agent-assisted game development and automated creative workflows.
 
-My long-term goal is to contribute to the development of world-leading foundation models in India.
+> **Long-term goal:** Contribute to the development of world-leading foundation models in India.
 
 ## Technical skills
 

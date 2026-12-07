@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="266" viewBox="0 0 860 266" role="img" aria-labelledby="t d">
+<title id="t">Bala Chandra Sekhar Reddy Moole</title><desc id="d">AI systems developer, independent app developer and final-year computer science student.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142d32"/><stop offset="1" stop-color="#244844"/></linearGradient><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#b3d5be" opacity=".16"/></pattern><clipPath id="clip"><rect width="860" height="266" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="860" height="266" fill="url(#bg)"/><rect width="860" height="266" fill="url(#dots)"/>
+<g fill="none" stroke="#a9d9ba" opacity=".26" stroke-width="1.5" transform="translate(745 125)"><circle r="104"/><circle r="79"/><circle r="49"/><path d="M-104 0H104M0-104V104M-74-74 74 74M-74 74 74-74"/><circle cx="-56" cy="-56" r="7" fill="#e6c48b"/><circle cx="79" cy="0" r="6" fill="#b3d9bf"/><circle cx="0" cy="49" r="5" fill="#b3d9bf"/></g>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="30" y="27" width="113" height="26" rx="13" fill="#d4e9d6"/><text x="86.5" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#20463b" letter-spacing="1.2">AI ENGINEERING</text>
+<text x="30" y="102" font-size="34" font-weight="700" fill="#fff9eb">Bala Chandra Sekhar Reddy Moole</text><text x="30" y="141" font-size="20" fill="#bce4cf">AI systems · Mobile applications · Developer tools</text><text x="30" y="175" font-size="15" fill="#e0eee4">Final-year Computer Science · VIT-AP University · India</text><path d="M30 199H630" stroke="#8bb6a6" opacity=".5"/><text x="30" y="231" font-size="16" fill="#f4d69c" font-weight="600">Building reliable, efficient AI systems.</text>
+</g></g></svg>
