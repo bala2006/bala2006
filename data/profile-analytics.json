@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:24:21.819Z",
+  "generatedAt": "2026-12-28T13:38:10.237Z",
   "owner": "bala2006",
   "scope": "Public non-fork repositories; commit activity on each default branch.",
   "repos": [
@@ -284,7 +284,7 @@
   "pullRequests": 109,
   "issues": 18,
   "commits52w": 911,
-  "activeRepos90d": 14,
+  "activeRepos90d": 12,
   "languages": [
     {
       "name": "TypeScript",
@@ -1980,12 +1980,12 @@
     {
       "name": "laya-browser-mcp",
       "url": "https://github.com/bala2006/laya-browser-mcp",
-      "commits90d": 6
+      "commits90d": 0
     },
     {
       "name": "laya-rail",
       "url": "https://github.com/bala2006/laya-rail",
-      "commits90d": 1
+      "commits90d": 0
     },
     {
       "name": "luna-calorie-releases",
